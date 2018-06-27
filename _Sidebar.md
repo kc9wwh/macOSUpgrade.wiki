@@ -5,7 +5,7 @@
      1. [Getting the Script](/kc9wwh/macOSUpgrade/wiki/Getting-Started#getting-the-script)
      2. [Packaging the Installer](/kc9wwh/macOSUpgrade/wiki/Getting-Started#packaging-the-installer)
      3. [Creating the Caching Policy](/kc9wwh/macOSUpgrade/wiki/Getting-Started#creating-the-caching-policy)
-     4. [Creating the On-Demand Download Policy]/kc9wwh/macOSUpgrade/wiki/Getting-Started(#creating-the-on-demand-download-policy)
+     4. [Creating the On-Demand Download Policy](/kc9wwh/macOSUpgrade/wiki/Getting-Started#creating-the-on-demand-download-policy)
      5. [Creating the Self Service Policy](/kc9wwh/macOSUpgrade/wiki/Getting-Started#creating-the-self-service-policy)
      6. [Go Time](#go-time)
 3. [Optional Features](/kc9wwh/macOSUpgrade/wiki/Optional-Features)
